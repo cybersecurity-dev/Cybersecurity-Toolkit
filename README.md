@@ -17,7 +17,7 @@
 
 ## Antivirus Arsenal
 
-### ClamAV
+### [ClamAV](https://docs.clamav.net/)
 - Linux
 - Windows
 
