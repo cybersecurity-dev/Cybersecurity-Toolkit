@@ -17,6 +17,9 @@
 
 ## Antivirus Arsenal
 
+### ClamAV
+- Linux
+- Windows
 
 
 ##
