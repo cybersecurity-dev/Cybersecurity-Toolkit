@@ -1,4 +1,13 @@
+<div align="center">
+
 # Cybersecurity Toolkit
+[![FreeBSD](https://img.shields.io/badge/FreeBSD-AB2B28?style=for-the-badge&logo=freebsd&logoColor=white)]()
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)]()
+[![Windows](https://custom-icon-badges.demolab.com/badge/Windows-0078D6?style=for-the-badge&logo=windows11&logoColor=white)]()
+
+</div>
+
+
 
 <p align="center">
     <a href="https://github.com/cybersecurity-dev/"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/github.svg" alt="GitHub"></a>
@@ -18,9 +27,11 @@
 ## Antivirus Arsenal
 
 ### [ClamAV](https://docs.clamav.net/)
-- Linux
-- Windows
+- [Linux](./Linux/Clamav)
+> 
 
+- [Windows](./Windows/Clamav)
+> 
 
 ##
 
