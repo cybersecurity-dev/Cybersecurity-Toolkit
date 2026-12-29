@@ -44,7 +44,4 @@ You can access the my awesome lists [here](https://cyberthreatdefence.com/my_awe
 ### Contributors
 [Thanks goes to these contributors](https://github.com/cybersecurity-dev/Cybersecurity-Toolkit/graphs/contributors)!
 
-### License
-[![CC0](http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](http://creativecommons.org/publicdomain/zero/1.0)
-
 [🔼 Back to top](#cybersecurity-toolkit)
